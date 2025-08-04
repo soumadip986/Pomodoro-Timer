@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Pomodoro Timer | Earnify</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="timer-container">
+            <button class="settings-btn" id="settings-btn">
+                <i class="fas fa-cog"></i>
+            </button>
+            
+            <div class="header">
+                <h1>Pomodoro Timer</h1>
+                <p>Boost Your Productivity</p>
+            </div>
+            
+            <div class="mode-selector">
+                <button class="mode-btn active" data-mode="pomodoro">Pomodoro</button>
+                <button class="mode-btn" data-mode="short-break">Short Break</button>
+                <button class="mode-btn" data-mode="long-break">Long Break</button>
+            </div>
+            
+            <svg class="progress-ring" width="300" height="300">
+                <circle class="progress-ring__circle" r="140" cx="150" cy="150"></circle>
+                <circle class="progress-ring__progress" r="140" cx="150" cy="150" stroke-dasharray="880" stroke-dashoffset="880"></circle>
+            </svg>
+            
+            <div class="timer-display" id="timer">25:00</div>
+            
+            <div class="controls">
+                <button class="btn start-btn" id="start-btn">Start</button>
+                <button class="btn reset-btn" id="reset-btn">Reset</button>
+            </div>
+        </div>
+    </div>
+    
+    <div class="particles" id="particles"></div>
+
+     <script src="script.js"></script>
+</body>
+</html>
